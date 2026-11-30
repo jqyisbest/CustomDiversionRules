@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 35971
+# Total count: 35972
 #
-# Update: 2026-11-29 07:48:35(GMT+8)
+# Update: 2026-11-30 08:32:58(GMT+8)
 #
 #==========================================================================
 payload:
@@ -28353,6 +28353,7 @@ payload:
   - DOMAIN-SUFFIX,snjulebu.com
   - DOMAIN-SUFFIX,snk-corp.co.jp
   - DOMAIN-SUFFIX,snk-corp.info
+  - DOMAIN-SUFFIX,snkesports.com
   - DOMAIN-SUFFIX,snkplaymore.info
   - DOMAIN-SUFFIX,snmc.io
   - DOMAIN-SUFFIX,snow.me
