@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 35972
+# Total count: 35973
 #
-# Update: 2026-12-01 16:36:14(GMT+8)
+# Update: 2026-12-02 23:11:44(GMT+8)
 #
 #==========================================================================
 payload:
@@ -1661,6 +1661,7 @@ payload:
   - DOMAIN-SUFFIX,alibabacloud.com.my
   - DOMAIN-SUFFIX,alibabacloud.com.sg
   - DOMAIN-SUFFIX,alibabacloud.com.tw
+  - DOMAIN-SUFFIX,alibabacloudsso.com
   - DOMAIN-SUFFIX,alicejapan.co.jp
   - DOMAIN-SUFFIX,alicloud.com
   - DOMAIN-SUFFIX,aliengu.com
