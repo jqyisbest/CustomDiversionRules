@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 125418
+# Total count: 125430
 #
-# Update: 2026-12-02 23:11:44(GMT+8)
+# Update: 2026-12-04 03:44:50(GMT+8)
 #
 #==========================================================================
 payload:
@@ -1846,6 +1846,7 @@ payload:
   - DOMAIN-SUFFIX,15scsc.com
   - DOMAIN-SUFFIX,15sn.com
   - DOMAIN-SUFFIX,15tianqi.com
+  - DOMAIN-SUFFIX,15tqj.com
   - DOMAIN-SUFFIX,15tqw.com
   - DOMAIN-SUFFIX,15wkd6i45lq3.com
   - DOMAIN-SUFFIX,15xdd.com
@@ -10545,6 +10546,7 @@ payload:
   - DOMAIN-SUFFIX,aibookba.com
   - DOMAIN-SUFFIX,aibreeno.com
   - DOMAIN-SUFFIX,aibrm.com
+  - DOMAIN-SUFFIX,aibsd.com
   - DOMAIN-SUFFIX,aibwz.asia
   - DOMAIN-SUFFIX,aic707.com
   - DOMAIN-SUFFIX,aicai.com
@@ -37285,6 +37287,7 @@ payload:
   - DOMAIN-SUFFIX,gdolai.com
   - DOMAIN-SUFFIX,gdou.com
   - DOMAIN-SUFFIX,gdpace.com
+  - DOMAIN-SUFFIX,gdpass.com
   - DOMAIN-SUFFIX,gdpcdz.com
   - DOMAIN-SUFFIX,gdpdd.com
   - DOMAIN-SUFFIX,gdpengquan.com
@@ -42652,6 +42655,7 @@ payload:
   - DOMAIN-SUFFIX,gzmpc.com
   - DOMAIN-SUFFIX,gzmri.com
   - DOMAIN-SUFFIX,gzmstech.com
+  - DOMAIN-SUFFIX,gzmtr.cc
   - DOMAIN-SUFFIX,gzmtr.com
   - DOMAIN-SUFFIX,gzmtrticket.com
   - DOMAIN-SUFFIX,gzmylike.com
@@ -43260,6 +43264,7 @@ payload:
   - DOMAIN-SUFFIX,haishuokj.com
   - DOMAIN-SUFFIX,haishuu.com
   - DOMAIN-SUFFIX,haita.io
+  - DOMAIN-SUFFIX,haita.tv
   - DOMAIN-SUFFIX,haitaibrowser.com
   - DOMAIN-SUFFIX,haitaichina.com
   - DOMAIN-SUFFIX,haitakuajing.com
@@ -44975,6 +44980,7 @@ payload:
   - DOMAIN-SUFFIX,hellogithub.com
   - DOMAIN-SUFFIX,hellogitlab.com
   - DOMAIN-SUFFIX,helloglobal.com
+  - DOMAIN-SUFFIX,hellogroup.com
   - DOMAIN-SUFFIX,hellogroup.vip
   - DOMAIN-SUFFIX,hellogslb.com
   - DOMAIN-SUFFIX,hellohuohu.com
@@ -57048,6 +57054,7 @@ payload:
   - DOMAIN-SUFFIX,jxiaolan.com
   - DOMAIN-SUFFIX,jxic.com
   - DOMAIN-SUFFIX,jximage.com
+  - DOMAIN-SUFFIX,jxinplay.com
   - DOMAIN-SUFFIX,jxjatv.com
   - DOMAIN-SUFFIX,jxjdgy.com
   - DOMAIN-SUFFIX,jxjee.com
@@ -66809,6 +66816,7 @@ payload:
   - DOMAIN-SUFFIX,mocache.com
   - DOMAIN-SUFFIX,mocafilm.com
   - DOMAIN-SUFFIX,mocartoon.com
+  - DOMAIN-SUFFIX,mocdn.net
   - DOMAIN-SUFFIX,mochafengbao.com
   - DOMAIN-SUFFIX,mochateam.com
   - DOMAIN-SUFFIX,mochi.website
@@ -70644,6 +70652,7 @@ payload:
   - DOMAIN-SUFFIX,nswyun.com
   - DOMAIN-SUFFIX,nswzs.com
   - DOMAIN-SUFFIX,nsxdns.com
+  - DOMAIN-SUFFIX,nsxdns.net
   - DOMAIN-SUFFIX,nsxww.com
   - DOMAIN-SUFFIX,nsydt.com
   - DOMAIN-SUFFIX,nsynu.com
@@ -78341,6 +78350,7 @@ payload:
   - DOMAIN-SUFFIX,rotora-china.com
   - DOMAIN-SUFFIX,rotorgroup.com
   - DOMAIN-SUFFIX,rouding.com
+  - DOMAIN-SUFFIX,roudns.com
   - DOMAIN-SUFFIX,rouexdmv.com
   - DOMAIN-SUFFIX,roujiaosuo.com
   - DOMAIN-SUFFIX,roukabz.com
@@ -81792,6 +81802,7 @@ payload:
   - DOMAIN-SUFFIX,shenzhenjgw.com
   - DOMAIN-SUFFIX,shenzhenlianhua.com
   - DOMAIN-SUFFIX,shenzhenmakerfaire.com
+  - DOMAIN-SUFFIX,shenzhenmc.com
   - DOMAIN-SUFFIX,shenzhenshouxin.com
   - DOMAIN-SUFFIX,shenzhenshuixie.com
   - DOMAIN-SUFFIX,shenzhentong.com
@@ -106268,6 +106279,7 @@ payload:
   - DOMAIN-SUFFIX,yoyokko.com
   - DOMAIN-SUFFIX,yoyoogo.com
   - DOMAIN-SUFFIX,yoyosc.com
+  - DOMAIN-SUFFIX,yoyoticket.com
   - DOMAIN-SUFFIX,yoyotown.com
   - DOMAIN-SUFFIX,yoyou.com
   - DOMAIN-SUFFIX,yoytang.com
