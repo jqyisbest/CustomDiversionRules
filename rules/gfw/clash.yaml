@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 35975
+# Total count: 35981
 #
-# Update: 2026-12-04 03:44:50(GMT+8)
+# Update: 2026-12-05 09:07:04(GMT+8)
 #
 #==========================================================================
 payload:
@@ -23506,6 +23506,7 @@ payload:
   - DOMAIN-SUFFIX,open.firstory.me
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openallweb.com
   - DOMAIN-SUFFIX,openamt.com
   - DOMAIN-SUFFIX,openapiplatform.com
@@ -24155,6 +24156,7 @@ payload:
   - DOMAIN-SUFFIX,paywb.com
   - DOMAIN-SUFFIX,paywb.ru
   - DOMAIN-SUFFIX,payypal.com
+  - DOMAIN-SUFFIX,payzonaecom.com
   - DOMAIN-SUFFIX,pbabes.com
   - DOMAIN-SUFFIX,pbjar1205.pro
   - DOMAIN-SUFFIX,pble.ac.uk
@@ -25636,6 +25638,7 @@ payload:
   - DOMAIN-SUFFIX,qgadmin.qatp1.net
   - DOMAIN-SUFFIX,qgadmin.qcpp1.net
   - DOMAIN-SUFFIX,qgadmin.qpdp1.net
+  - DOMAIN-SUFFIX,qgcmz.com
   - DOMAIN-SUFFIX,qgirl.com.tw
   - DOMAIN-SUFFIX,qhigh.com
   - DOMAIN-SUFFIX,qi-gong.me
@@ -27312,6 +27315,7 @@ payload:
   - DOMAIN-SUFFIX,search.xxx
   - DOMAIN-SUFFIX,search.yahoo.co.jp
   - DOMAIN-SUFFIX,search25.ac.uk
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,searchlightpictures.com
   - DOMAIN-SUFFIX,searchtruth.com
   - DOMAIN-SUFFIX,searx.me
@@ -33178,6 +33182,7 @@ payload:
   - DOMAIN-SUFFIX,waf.ac.uk
   - DOMAIN-SUFFIX,waffle1999.com
   - DOMAIN-SUFFIX,wahas.com
+  - DOMAIN-SUFFIX,waifulabs.com
   - DOMAIN-SUFFIX,waigaobu.com
   - DOMAIN-SUFFIX,waikeung.org
   - DOMAIN-SUFFIX,wailaike.net
@@ -34506,6 +34511,7 @@ payload:
   - DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
   - DOMAIN-SUFFIX,xn--sgt856gbjl.cc
   - DOMAIN-SUFFIX,xn--sjqr38j.com
+  - DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
   - DOMAIN-SUFFIX,xn--tkry91n.com
   - DOMAIN-SUFFIX,xn--u2u927b.com
   - DOMAIN-SUFFIX,xn--ubt498knmf.com

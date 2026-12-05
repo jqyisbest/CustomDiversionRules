@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 125430
+# Total count: 125432
 #
-# Update: 2026-12-04 03:44:50(GMT+8)
+# Update: 2026-12-05 09:07:04(GMT+8)
 #
 #==========================================================================
 payload:
@@ -13470,7 +13470,6 @@ payload:
   - DOMAIN-SUFFIX,axhimalayancc.com
   - DOMAIN-SUFFIX,axhub.im
   - DOMAIN-SUFFIX,axiang.com
-  - DOMAIN-SUFFIX,axiba66.com
   - DOMAIN-SUFFIX,axilone-shunhua.com
   - DOMAIN-SUFFIX,axinsur.com
   - DOMAIN-SUFFIX,axisfluid.com
@@ -49603,6 +49602,7 @@ payload:
   - DOMAIN-SUFFIX,hzmeizhuo.com
   - DOMAIN-SUFFIX,hzmest.com
   - DOMAIN-SUFFIX,hzmetro.com
+  - DOMAIN-SUFFIX,hzmetro.net
   - DOMAIN-SUFFIX,hzmgdj.com
   - DOMAIN-SUFFIX,hzmixc.com
   - DOMAIN-SUFFIX,hzmkdq.com
@@ -101426,6 +101426,7 @@ payload:
   - DOMAIN-SUFFIX,xmfunny.com
   - DOMAIN-SUFFIX,xmfxgjzx.com
   - DOMAIN-SUFFIX,xmgd.com
+  - DOMAIN-SUFFIX,xmgdjt.net
   - DOMAIN-SUFFIX,xmgouemc.com
   - DOMAIN-SUFFIX,xmgps.com
   - DOMAIN-SUFFIX,xmgsd.com
@@ -101622,6 +101623,7 @@ payload:
   - DOMAIN-SUFFIX,xn--bjq584at06c.shop
   - DOMAIN-SUFFIX,xn--btvs3aw8fhtbms310k.com
   - DOMAIN-SUFFIX,xn--bxyy83e.net
+  - DOMAIN-SUFFIX,xn--ces58mzziik1c.com
   - DOMAIN-SUFFIX,xn--cesw6hd3s99f.com
   - DOMAIN-SUFFIX,xn--cesx3oukw29l.com
   - DOMAIN-SUFFIX,xn--chq84itwgrb674blm6f.com
