@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 35980
+# Total count: 35986
 #
-# Update: 2026-12-05 09:07:04(GMT+8)
+# Update: 2026-12-06 08:20:08(GMT+8)
 #
 #==========================================================================
 DOMAIN-SUFFIX,000webhost.com
@@ -5953,6 +5953,9 @@ DOMAIN-SUFFIX,bybit.ada.support
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -11660,8 +11663,10 @@ DOMAIN-SUFFIX,fetlife.com
 DOMAIN-SUFFIX,fevernet.com
 DOMAIN-SUFFIX,ff.im
 DOMAIN-SUFFIX,ffacebook.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffc.ac.uk
 DOMAIN-SUFFIX,ffddff.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fffdm.com
 DOMAIN-SUFFIX,fffff.at
 DOMAIN-SUFFIX,fffucked.com
@@ -34063,6 +34068,7 @@ DOMAIN-SUFFIX,wsjmediakit.com
 DOMAIN-SUFFIX,wsjplus.com
 DOMAIN-SUFFIX,wsjshop.com
 DOMAIN-SUFFIX,wsjwine.com
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wspcr.ac.uk
 DOMAIN-SUFFIX,wtbn.org
 DOMAIN-SUFFIX,wtc.ac.uk
