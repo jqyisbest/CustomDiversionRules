@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 35987
+# Total count: 35989
 #
-# Update: 2026-12-09 11:49:08(GMT+8)
+# Update: 2026-12-10 15:44:29(GMT+8)
 #
 #==========================================================================
 payload:
@@ -25809,6 +25809,8 @@ payload:
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
   - DOMAIN-SUFFIX,qwapi.com
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qx.net
   - DOMAIN-SUFFIX,qxbbs.org
   - DOMAIN-SUFFIX,qysg.cc
