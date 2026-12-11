@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 125657
+# Total count: 125648
 #
-# Update: 2026-12-10 15:44:29(GMT+8)
+# Update: 2026-12-11 17:18:30(GMT+8)
 #
 #==========================================================================
 payload:
@@ -1945,7 +1945,6 @@ payload:
   - DOMAIN-SUFFIX,1685188.com
   - DOMAIN-SUFFIX,1686888.com
   - DOMAIN-SUFFIX,1688.com
-  - DOMAIN-SUFFIX,1688.xn--unup4y
   - DOMAIN-SUFFIX,1688.xn--vhquv
   - DOMAIN-SUFFIX,16885.com
   - DOMAIN-SUFFIX,16886000.com
@@ -29252,6 +29251,7 @@ payload:
   - DOMAIN-SUFFIX,discuzfans.net
   - DOMAIN-SUFFIX,discuzlab.com
   - DOMAIN-SUFFIX,disenjn.com
+  - DOMAIN-SUFFIX,dishang.com
   - DOMAIN-SUFFIX,dishen.com
   - DOMAIN-SUFFIX,dishuge.com
   - DOMAIN-SUFFIX,dishuizhijia.com
@@ -35905,7 +35905,6 @@ payload:
   - DOMAIN-SUFFIX,ftp.pet
   - DOMAIN-SUFFIX,ftsafe.com
   - DOMAIN-SUFFIX,ftsfund.com
-  - DOMAIN-SUFFIX,ftsup.com
   - DOMAIN-SUFFIX,ftswcc.com
   - DOMAIN-SUFFIX,fttrs.com
   - DOMAIN-SUFFIX,ftuan.com
@@ -40661,7 +40660,6 @@ payload:
   - DOMAIN-SUFFIX,gxawjmy.com
   - DOMAIN-SUFFIX,gxaxjy.com
   - DOMAIN-SUFFIX,gxaxpc.com
-  - DOMAIN-SUFFIX,gxb.icu
   - DOMAIN-SUFFIX,gxb.io
   - DOMAIN-SUFFIX,gxbaichen.com
   - DOMAIN-SUFFIX,gxbaidu.net
@@ -60031,6 +60029,7 @@ payload:
   - DOMAIN-SUFFIX,laizi.net
   - DOMAIN-SUFFIX,lajoson.com
   - DOMAIN-SUFFIX,lakala.com
+  - DOMAIN-SUFFIX,lakecn.com
   - DOMAIN-SUFFIX,lalaba.com
   - DOMAIN-SUFFIX,lalavision.com
   - DOMAIN-SUFFIX,lalawaimai.com
@@ -62637,7 +62636,6 @@ payload:
   - DOMAIN-SUFFIX,lnlib.net
   - DOMAIN-SUFFIX,lnlon-zdh.com
   - DOMAIN-SUFFIX,lnlotto.com
-  - DOMAIN-SUFFIX,lnme1q1qa.com
   - DOMAIN-SUFFIX,lnmtc.com
   - DOMAIN-SUFFIX,lnmu3h.com
   - DOMAIN-SUFFIX,lnnoo.com
@@ -78615,7 +78613,6 @@ payload:
   - DOMAIN-SUFFIX,rslg-china.com
   - DOMAIN-SUFFIX,rsm.download.prss.microsoft.com
   - DOMAIN-SUFFIX,rsmods.cc
-  - DOMAIN-SUFFIX,rsmods.me
   - DOMAIN-SUFFIX,rsmods.net
   - DOMAIN-SUFFIX,rsnschina.com
   - DOMAIN-SUFFIX,rsplcdcs.com
@@ -82093,7 +82090,6 @@ payload:
   - DOMAIN-SUFFIX,shhyhy.com
   - DOMAIN-SUFFIX,shhzcj.com
   - DOMAIN-SUFFIX,shi-ming.com
-  - DOMAIN-SUFFIX,shiabank.com
   - DOMAIN-SUFFIX,shianzhixuan.com
   - DOMAIN-SUFFIX,shibaili.com
   - DOMAIN-SUFFIX,shibangchina.com
@@ -88334,7 +88330,6 @@ payload:
   - DOMAIN-SUFFIX,taomanhua.com
   - DOMAIN-SUFFIX,taomee.com
   - DOMAIN-SUFFIX,taomeixie.com
-  - DOMAIN-SUFFIX,taomike.com
   - DOMAIN-SUFFIX,taoming.com
   - DOMAIN-SUFFIX,taomingshi.com
   - DOMAIN-SUFFIX,taomingyan.com
@@ -88477,7 +88472,6 @@ payload:
   - DOMAIN-SUFFIX,tb-whatsapp.com
   - DOMAIN-SUFFIX,tb.biz
   - DOMAIN-SUFFIX,tb.pub
-  - DOMAIN-SUFFIX,tb4gv2cp5z.com
   - DOMAIN-SUFFIX,tb58.net
   - DOMAIN-SUFFIX,tbaas.tech
   - DOMAIN-SUFFIX,tbadc.com
@@ -89304,7 +89298,6 @@ payload:
   - DOMAIN-SUFFIX,test-cignacmb.com
   - DOMAIN-SUFFIX,test-relay-service.djicdn.com
   - DOMAIN-SUFFIX,test.codata.lenovo.com
-  - DOMAIN-SUFFIX,test.qi.lenovo.com
   - DOMAIN-SUFFIX,testbird.com
   - DOMAIN-SUFFIX,testcoo.com
   - DOMAIN-SUFFIX,testeb.com
@@ -99869,7 +99862,6 @@ payload:
   - DOMAIN-SUFFIX,xianyuyouxi.com
   - DOMAIN-SUFFIX,xianzhanget.com
   - DOMAIN-SUFFIX,xianzhi.net
-  - DOMAIN-SUFFIX,xianzhice.com
   - DOMAIN-SUFFIX,xianzhid.com
   - DOMAIN-SUFFIX,xianzhongwang.com
   - DOMAIN-SUFFIX,xianzidaer.com
@@ -101632,7 +101624,6 @@ payload:
   - DOMAIN-SUFFIX,xmfish.com
   - DOMAIN-SUFFIX,xmfls.net
   - DOMAIN-SUFFIX,xmfunny.com
-  - DOMAIN-SUFFIX,xmfxgjzx.com
   - DOMAIN-SUFFIX,xmgd.com
   - DOMAIN-SUFFIX,xmgdjt.net
   - DOMAIN-SUFFIX,xmgouemc.com
