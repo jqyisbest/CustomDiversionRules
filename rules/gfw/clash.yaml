@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 35994
+# Total count: 36001
 #
-# Update: 2026-12-15 22:13:57(GMT+8)
+# Update: 2026-12-16 16:44:08(GMT+8)
 #
 #==========================================================================
 payload:
@@ -30638,6 +30638,7 @@ payload:
   - DOMAIN-SUFFIX,timestalks.com
   - DOMAIN-SUFFIX,timeweb.cloud
   - DOMAIN-SUFFIX,timeweb.com
+  - DOMAIN-SUFFIX,timeweb.org
   - DOMAIN-SUFFIX,timeweb.tech
   - DOMAIN-SUFFIX,timewebcloud.kz
   - DOMAIN-SUFFIX,timi1.me
@@ -31280,6 +31281,8 @@ payload:
   - DOMAIN-SUFFIX,tw.jiepang.com
   - DOMAIN-SUFFIX,tw.weibo.com
   - DOMAIN-SUFFIX,tw01.org
+  - DOMAIN-SUFFIX,tw1.ru
+  - DOMAIN-SUFFIX,tw1.su
   - DOMAIN-SUFFIX,tw985.com
   - DOMAIN-SUFFIX,twaitter.com
   - DOMAIN-SUFFIX,twapperkeeper.com
@@ -31290,6 +31293,7 @@ payload:
   - DOMAIN-SUFFIX,twbbs.org
   - DOMAIN-SUFFIX,twbbs.tw
   - DOMAIN-SUFFIX,twblogger.com
+  - DOMAIN-SUFFIX,twc1.net
   - DOMAIN-SUFFIX,twca.com.tw
   - DOMAIN-SUFFIX,twcomix.com
   - DOMAIN-SUFFIX,twcstorage.ru
@@ -31779,6 +31783,7 @@ payload:
   - DOMAIN-SUFFIX,understanding-inequalities.ac.uk
   - DOMAIN-SUFFIX,understandingsociety.ac.uk
   - DOMAIN-SUFFIX,underwoodammo.com
+  - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,unext-info.jp
   - DOMAIN-SUFFIX,unext.co.jp
   - DOMAIN-SUFFIX,unext.jp
@@ -33455,6 +33460,7 @@ payload:
   - DOMAIN-SUFFIX,websitepulse.com
   - DOMAIN-SUFFIX,websnapr.com
   - DOMAIN-SUFFIX,webster.ac.uk
+  - DOMAIN-SUFFIX,webtm.ru
   - DOMAIN-SUFFIX,webtoons.com
   - DOMAIN-SUFFIX,webtoonscorp.com
   - DOMAIN-SUFFIX,webtype.com
@@ -35338,6 +35344,7 @@ payload:
   - DOMAIN-SUFFIX,youtrannytube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube.ae
   - DOMAIN-SUFFIX,youtube.al
