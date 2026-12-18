@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 36000
+# Total count: 36039
 #
-# Update: 2026-12-18 06:19:22(GMT+8)
+# Update: 2026-12-19 06:14:49(GMT+8)
 #
 #==========================================================================
 DOMAIN-SUFFIX,000webhost.com
@@ -980,6 +980,7 @@ DOMAIN-SUFFIX,addyoutube.com
 DOMAIN-SUFFIX,adelaidebbs.com
 DOMAIN-SUFFIX,adelaidenow.com.au
 DOMAIN-SUFFIX,adeptt.ac.uk
+DOMAIN-SUFFIX,adfox.ru
 DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,adguard-dns.com
 DOMAIN-SUFFIX,adguard-dns.io
@@ -1082,6 +1083,7 @@ DOMAIN-SUFFIX,adinst.com
 DOMAIN-SUFFIX,adlib.ac.uk
 DOMAIN-SUFFIX,adls.ac.uk
 DOMAIN-SUFFIX,admeld.com
+DOMAIN-SUFFIX,admetrica.ru
 DOMAIN-SUFFIX,admin.recaptcha.net
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
@@ -1139,9 +1141,11 @@ DOMAIN-SUFFIX,adrn.ac.uk
 DOMAIN-SUFFIX,ads-pixiv.net
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads.ac.uk
+DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
+DOMAIN-SUFFIX,adsgram.ai
 DOMAIN-SUFFIX,adskcloud.com
 DOMAIN-SUFFIX,adskcloud.net
 DOMAIN-SUFFIX,adskeng.net
@@ -2328,6 +2332,8 @@ DOMAIN-SUFFIX,apollocrewe.ac.uk
 DOMAIN-SUFFIX,apornotube.net
 DOMAIN-SUFFIX,aporntv.com
 DOMAIN-SUFFIX,apornvideo.com
+DOMAIN-SUFFIX,app-ads-services.com
+DOMAIN-SUFFIX,app-analytics-services-att.com
 DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-dynamics.com
 DOMAIN-SUFFIX,app-measurement-cn.com
@@ -2697,6 +2703,7 @@ DOMAIN-SUFFIX,appstore.co.id
 DOMAIN-SUFFIX,appstore.hk
 DOMAIN-SUFFIX,appstore.my
 DOMAIN-SUFFIX,appstore.ph
+DOMAIN-SUFFIX,apptracer.ru
 DOMAIN-SUFFIX,appule.com
 DOMAIN-SUFFIX,appye.com
 DOMAIN-SUFFIX,appyq.com
@@ -5684,6 +5691,7 @@ DOMAIN-SUFFIX,broomfield.ac.uk
 DOMAIN-SUFFIX,broomsbarn.ac.uk
 DOMAIN-SUFFIX,brotli.org
 DOMAIN-SUFFIX,brourou.com
+DOMAIN-SUFFIX,browser.events.data.msn.cn
 DOMAIN-SUFFIX,browser.kagi.com
 DOMAIN-SUFFIX,browser.run
 DOMAIN-SUFFIX,browserleaks.com
@@ -7214,6 +7222,7 @@ DOMAIN-SUFFIX,claravenger.com
 DOMAIN-SUFFIX,clarendon.ac.uk
 DOMAIN-SUFFIX,clarin.ac.uk
 DOMAIN-SUFFIX,clarionproject.org
+DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,clarivate.com
 DOMAIN-SUFFIX,clash.com
 DOMAIN-SUFFIX,clashmi.app
@@ -8178,6 +8187,7 @@ DOMAIN-SUFFIX,cwrc.ac.uk
 DOMAIN-SUFFIX,cws.ac.uk
 DOMAIN-SUFFIX,cws.conviva.com
 DOMAIN-SUFFIX,cxacg.com
+DOMAIN-SUFFIX,cxhub.ru
 DOMAIN-SUFFIX,cy22.tv
 DOMAIN-SUFFIX,cyber-bay.info
 DOMAIN-SUFFIX,cyber-bay.org
@@ -9395,6 +9405,9 @@ DOMAIN-SUFFIX,doub.io
 DOMAIN-SUFFIX,doubibackup.com
 DOMAIN-SUFFIX,doubiyunbackup.com
 DOMAIN-SUFFIX,doubleclick-cn.net
+DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doublethinklab.org
 DOMAIN-SUFFIX,doubmirror.cf
@@ -12083,6 +12096,7 @@ DOMAIN-SUFFIX,foundationyear.ac.uk
 DOMAIN-SUFFIX,fountmedia.io
 DOMAIN-SUFFIX,fourthinternational.org
 DOMAIN-SUFFIX,fourthns.systems
+DOMAIN-SUFFIX,fout.jp
 DOMAIN-SUFFIX,fox-corporation.com
 DOMAIN-SUFFIX,fox-news.com
 DOMAIN-SUFFIX,fox.com
@@ -13410,6 +13424,7 @@ DOMAIN-SUFFIX,gmodules.com
 DOMAIN-SUFFIX,gmoney.org
 DOMAIN-SUFFIX,gmopg.jp
 DOMAIN-SUFFIX,gmosign.com
+DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,gmossp.jp
 DOMAIN-SUFFIX,gmp4.com
 DOMAIN-SUFFIX,gmsa.ac.uk
@@ -13777,8 +13792,11 @@ DOMAIN-SUFFIX,google.vu
 DOMAIN-SUFFIX,google.ws
 DOMAIN-SUFFIX,googleacquisitionmigration.com
 DOMAIN-SUFFIX,googleadapis.com
+DOMAIN-SUFFIX,googleads-cn.com
+DOMAIN-SUFFIX,googleads.com
 DOMAIN-SUFFIX,googleadservices-cn.com
 DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googleadsserving.cn
 DOMAIN-SUFFIX,googleanalytics.com
 DOMAIN-SUFFIX,googleapis-cn.com
 DOMAIN-SUFFIX,googleapis.cn
@@ -15707,6 +15725,7 @@ DOMAIN-SUFFIX,i-cable.com
 DOMAIN-SUFFIX,i-cablecomm.com
 DOMAIN-SUFFIX,i-centralwm.ac.uk
 DOMAIN-SUFFIX,i-lab.ac.uk
+DOMAIN-SUFFIX,i-mobile.co.jp
 DOMAIN-SUFFIX,i-o-u.info
 DOMAIN-SUFFIX,i-part.com.tw
 DOMAIN-SUFFIX,i-scmp.com
@@ -16286,6 +16305,7 @@ DOMAIN-SUFFIX,imore.com
 DOMAIN-SUFFIX,imovie.eu
 DOMAIN-SUFFIX,imoviegallery.com
 DOMAIN-SUFFIX,imoviestage.com
+DOMAIN-SUFFIX,impact-ad.jp
 DOMAIN-SUFFIX,impact-hei.ac.uk
 DOMAIN-SUFFIX,impact.ac.uk
 DOMAIN-SUFFIX,impact.org.au
@@ -20185,6 +20205,8 @@ DOMAIN-SUFFIX,michinokubank.co.jp
 DOMAIN-SUFFIX,mickey.tv
 DOMAIN-SUFFIX,mickybells.com
 DOMAIN-SUFFIX,micoach.com
+DOMAIN-SUFFIX,microad.co.jp
+DOMAIN-SUFFIX,microad.jp
 DOMAIN-SUFFIX,microbit.org
 DOMAIN-SUFFIX,microbusiness.ac.uk
 DOMAIN-SUFFIX,microgravity.ac.uk
@@ -20813,6 +20835,7 @@ DOMAIN-SUFFIX,mobilepornmovies.com
 DOMAIN-SUFFIX,mobileview.page
 DOMAIN-SUFFIX,mobilevrxxx.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,mobilitymoodplace.ac.uk
 DOMAIN-SUFFIX,mobimon.com.tw
 DOMAIN-SUFFIX,mobmyanmar.com
@@ -21199,6 +21222,7 @@ DOMAIN-SUFFIX,ms365surfaceoffer.com
 DOMAIN-SUFFIX,ms4dre.com
 DOMAIN-SUFFIX,msa-it.org
 DOMAIN-SUFFIX,msa.ac.uk
+DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,mscassessment.ac.uk
 DOMAIN-SUFFIX,mschallenge2018.com
@@ -21391,6 +21415,7 @@ DOMAIN-SUFFIX,my903.com
 DOMAIN-SUFFIX,my9nj.com
 DOMAIN-SUFFIX,myaccountglobalcash.com
 DOMAIN-SUFFIX,myactimes.com
+DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,myamateurgirls.net
 DOMAIN-SUFFIX,myamateurtv.com
 DOMAIN-SUFFIX,myanmar-porn.com
@@ -21918,6 +21943,7 @@ DOMAIN-SUFFIX,nekora.main.jp
 DOMAIN-SUFFIX,nekoslovakia.net
 DOMAIN-SUFFIX,nekoxxx.com
 DOMAIN-SUFFIX,nelcls.ac.uk
+DOMAIN-SUFFIX,nelreports.net
 DOMAIN-SUFFIX,nelson.ac.uk
 DOMAIN-SUFFIX,nelsoncollege.ac.uk
 DOMAIN-SUFFIX,nelsongroup.ac.uk
@@ -23512,6 +23538,7 @@ DOMAIN-SUFFIX,open.com.hk
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openallweb.com
 DOMAIN-SUFFIX,openamt.com
@@ -26967,6 +26994,8 @@ DOMAIN-SUFFIX,samc.ac.uk
 DOMAIN-SUFFIX,samebags.com
 DOMAIN-SUFFIX,sams.ac.uk
 DOMAIN-SUFFIX,samsung.com
+DOMAIN-SUFFIX,samsungadhub.com
+DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,samsungapps.com
 DOMAIN-SUFFIX,samsungcloud.com
 DOMAIN-SUFFIX,samsungconsent.com
@@ -27474,6 +27503,7 @@ DOMAIN-SUFFIX,services-exchange.com
 DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,serviceshp.com
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,serviporno.com
 DOMAIN-SUFFIX,ses.ac.uk
 DOMAIN-SUFFIX,sesawe.net
@@ -29724,6 +29754,7 @@ DOMAIN-SUFFIX,t66y.com
 DOMAIN-SUFFIX,t91y.com
 DOMAIN-SUFFIX,taa-usa.org
 DOMAIN-SUFFIX,taaze.tw
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,tablesgenerator.com
 DOMAIN-SUFFIX,tablet-academy.ac.uk
 DOMAIN-SUFFIX,taboola.com
@@ -30904,6 +30935,7 @@ DOMAIN-SUFFIX,tpornstars.com
 DOMAIN-SUFFIX,tr-west-1.myhuaweicloud.com
 DOMAIN-SUFFIX,tr.com
 DOMAIN-SUFFIX,trac.ac.uk
+DOMAIN-SUFFIX,trace-flow.ru
 DOMAIN-SUFFIX,tracfone.com
 DOMAIN-SUFFIX,tracingnetworks.ac.uk
 DOMAIN-SUFFIX,tracker.gg
@@ -32721,6 +32753,7 @@ DOMAIN-SUFFIX,viznet.ac.uk
 DOMAIN-SUFFIX,vizvaz.com
 DOMAIN-SUFFIX,vjav.com
 DOMAIN-SUFFIX,vjmedia.com.hk
+DOMAIN-SUFFIX,vk-analytics.ru
 DOMAIN-SUFFIX,vk-apps.com
 DOMAIN-SUFFIX,vk-apps.ru
 DOMAIN-SUFFIX,vk-cdn.me
@@ -33463,6 +33496,8 @@ DOMAIN-SUFFIX,webtm.ru
 DOMAIN-SUFFIX,webtoons.com
 DOMAIN-SUFFIX,webtoonscorp.com
 DOMAIN-SUFFIX,webtype.com
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
 DOMAIN-SUFFIX,webwarper.net
 DOMAIN-SUFFIX,webworkerdaily.com
 DOMAIN-SUFFIX,wechatlawsuit.com
@@ -34864,6 +34899,7 @@ DOMAIN-SUFFIX,yaburi.men
 DOMAIN-SUFFIX,yaddal.tv
 DOMAIN-SUFFIX,yadi.sk
 DOMAIN-SUFFIX,yadori.club
+DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yaeby.info
 DOMAIN-SUFFIX,yaeby.pro
 DOMAIN-SUFFIX,yahoo-news.com.hk
@@ -35037,6 +35073,7 @@ DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,yamoon.club
 DOMAIN-SUFFIX,yande.re
 DOMAIN-SUFFIX,yandex-bank.net
+DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandex-team.com
 DOMAIN-SUFFIX,yandex-team.ru
 DOMAIN-SUFFIX,yandex.aero
@@ -35087,10 +35124,12 @@ DOMAIN-SUFFIX,yandexdataschool.com
 DOMAIN-SUFFIX,yandexdataschool.ru
 DOMAIN-SUFFIX,yandexgo.com
 DOMAIN-SUFFIX,yandexlyceum.ru
+DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,yandexwebcache.net
 DOMAIN-SUFFIX,yandexwebcache.org
 DOMAIN-SUFFIX,yanghengjun.com
 DOMAIN-SUFFIX,yangjianli.com
+DOMAIN-SUFFIX,yango-ads.com
 DOMAIN-SUFFIX,yango-b2b.com
 DOMAIN-SUFFIX,yango-team.com
 DOMAIN-SUFFIX,yango-tech.com
