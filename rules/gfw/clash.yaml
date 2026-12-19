@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 36040
+# Total count: 36041
 #
-# Update: 2026-12-19 06:14:49(GMT+8)
+# Update: 2026-12-20 05:31:49(GMT+8)
 #
 #==========================================================================
 payload:
@@ -17111,6 +17111,7 @@ payload:
   - DOMAIN-SUFFIX,itools.info
   - DOMAIN-SUFFIX,itrace.ac.uk
   - DOMAIN-SUFFIX,itripto.com
+  - DOMAIN-SUFFIX,itsacg.com
   - DOMAIN-SUFFIX,itsaol.com
   - DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
   - DOMAIN-SUFFIX,itsfuck.com
