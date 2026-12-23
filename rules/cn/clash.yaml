@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 125928
+# Total count: 125930
 #
-# Update: 2026-12-23 07:23:56(GMT+8)
+# Update: 2026-12-24 07:19:48(GMT+8)
 #
 #==========================================================================
 payload:
@@ -5601,7 +5601,6 @@ payload:
   - DOMAIN-SUFFIX,51yes.com
   - DOMAIN-SUFFIX,51yey.com
   - DOMAIN-SUFFIX,51yhdai.com
-  - DOMAIN-SUFFIX,51yhzp.com
   - DOMAIN-SUFFIX,51yidun.com
   - DOMAIN-SUFFIX,51yilu.com
   - DOMAIN-SUFFIX,51yip.com
@@ -11087,6 +11086,7 @@ payload:
   - DOMAIN-SUFFIX,aixuejun.com
   - DOMAIN-SUFFIX,aixuekku.com
   - DOMAIN-SUFFIX,aixuetang.com
+  - DOMAIN-SUFFIX,aixuex8.com
   - DOMAIN-SUFFIX,aixuexi.com
   - DOMAIN-SUFFIX,aixyy.com
   - DOMAIN-SUFFIX,aixzu.com
@@ -32730,6 +32730,7 @@ payload:
   - DOMAIN-SUFFIX,ens4.com
   - DOMAIN-SUFFIX,enshide.com
   - DOMAIN-SUFFIX,enshijob.com
+  - DOMAIN-SUFFIX,enshiparking.com
   - DOMAIN-SUFFIX,ensignworld.com
   - DOMAIN-SUFFIX,enstylement.com
   - DOMAIN-SUFFIX,ent001.com
@@ -45534,6 +45535,7 @@ payload:
   - DOMAIN-SUFFIX,hfhuamei.com
   - DOMAIN-SUFFIX,hfi-health.com
   - DOMAIN-SUFFIX,hfish.net
+  - DOMAIN-SUFFIX,hfjiyuan.com
   - DOMAIN-SUFFIX,hfjnxh.com
   - DOMAIN-SUFFIX,hfjscn.com
   - DOMAIN-SUFFIX,hfjsj.com
@@ -60576,6 +60578,7 @@ payload:
   - DOMAIN-SUFFIX,lattecake.com
   - DOMAIN-SUFFIX,lattefinance.com
   - DOMAIN-SUFFIX,lattice.vip
+  - DOMAIN-SUFFIX,lattoflex-cn.com
   - DOMAIN-SUFFIX,laungee.com
   - DOMAIN-SUFFIX,laupqc.com
   - DOMAIN-SUFFIX,laurelfilms.com
@@ -64088,7 +64091,6 @@ payload:
   - DOMAIN-SUFFIX,lylme.com
   - DOMAIN-SUFFIX,lylxjxc.com
   - DOMAIN-SUFFIX,lymarathon.com
-  - DOMAIN-SUFFIX,lymxj.com
   - DOMAIN-SUFFIX,lymy1684.com
   - DOMAIN-SUFFIX,lyngrhec.sbs
   - DOMAIN-SUFFIX,lynjoy.com
@@ -65342,6 +65344,7 @@ payload:
   - DOMAIN-SUFFIX,mczhihui.com
   - DOMAIN-SUFFIX,mczsok.com
   - DOMAIN-SUFFIX,mczwlt.net
+  - DOMAIN-SUFFIX,mczytech.com
   - DOMAIN-SUFFIX,mczyz.com
   - DOMAIN-SUFFIX,mczz.net
   - DOMAIN-SUFFIX,md5ma.com
@@ -99468,7 +99471,6 @@ payload:
   - DOMAIN-SUFFIX,xckssw.com
   - DOMAIN-SUFFIX,xckszx.com
   - DOMAIN-SUFFIX,xclawyers.org
-  - DOMAIN-SUFFIX,xclient.info
   - DOMAIN-SUFFIX,xcloudbase.com
   - DOMAIN-SUFFIX,xcmad.com
   - DOMAIN-SUFFIX,xcmg-dkrob.com
