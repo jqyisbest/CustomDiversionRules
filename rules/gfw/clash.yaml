@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 36085
+# Total count: 36090
 #
-# Update: 2026-12-25 07:07:53(GMT+8)
+# Update: 2026-12-26 07:05:14(GMT+8)
 #
 #==========================================================================
 payload:
@@ -4499,6 +4499,7 @@ payload:
   - DOMAIN-SUFFIX,binance.vision
   - DOMAIN-SUFFIX,binanceapi.com
   - DOMAIN-SUFFIX,binancecnt.com
+  - DOMAIN-SUFFIX,binancefuture.com
   - DOMAIN-SUFFIX,binanceru.net
   - DOMAIN-SUFFIX,binancezh.be
   - DOMAIN-SUFFIX,binancezh.biz
@@ -8705,6 +8706,7 @@ payload:
   - DOMAIN-SUFFIX,delltechnologies.com
   - DOMAIN-SUFFIX,delltechnologiescapital.com
   - DOMAIN-SUFFIX,delltechnologiesworld.com
+  - DOMAIN-SUFFIX,delta-dubbing.online
   - DOMAIN-SUFFIX,deltacredit.ru
   - DOMAIN-SUFFIX,deluxe.com.hk
   - DOMAIN-SUFFIX,delvenetworks.com
@@ -26244,6 +26246,7 @@ payload:
   - DOMAIN-SUFFIX,redditspace.com
   - DOMAIN-SUFFIX,redditstatic.com
   - DOMAIN-SUFFIX,redditstatus.com
+  - DOMAIN-SUFFIX,reddituploads.com
   - DOMAIN-SUFFIX,redfaptube.com
   - DOMAIN-SUFFIX,redgifs.com
   - DOMAIN-SUFFIX,redhat.com
@@ -32357,6 +32360,7 @@ payload:
   - DOMAIN-SUFFIX,veporn.com
   - DOMAIN-SUFFIX,vepornhd.club
   - DOMAIN-SUFFIX,veporno.net
+  - DOMAIN-SUFFIX,vercel-analytics.com
   - DOMAIN-SUFFIX,vercel-dns.com
   - DOMAIN-SUFFIX,vercel-insights.com
   - DOMAIN-SUFFIX,vercel-status.com
@@ -32366,6 +32370,7 @@ payload:
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,vercel.dev
   - DOMAIN-SUFFIX,vercel.events
+  - DOMAIN-SUFFIX,vercel.link
   - DOMAIN-SUFFIX,vercel.live
   - DOMAIN-SUFFIX,vercel.pub
   - DOMAIN-SUFFIX,vercel.sh
