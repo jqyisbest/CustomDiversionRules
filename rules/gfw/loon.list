@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 36229
+# Total count: 36240
 #
-# Update: 2026-12-30 07:48:38(GMT+8)
+# Update: 2026-12-31 07:50:52(GMT+8)
 #
 #==========================================================================
 DOMAIN-SUFFIX,000webhost.com
@@ -1143,10 +1143,13 @@ DOMAIN-SUFFIX,adpornu.xyz
 DOMAIN-SUFFIX,adrc-e.ac.uk
 DOMAIN-SUFFIX,adrn.ac.uk
 DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads.ac.uk
 DOMAIN-SUFFIX,ads.sber.ru
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.viqeo.tv
 DOMAIN-SUFFIX,ads.yahoo.com
 DOMAIN-SUFFIX,ads.yandex
@@ -2106,6 +2109,7 @@ DOMAIN-SUFFIX,analscreen.com
 DOMAIN-SUFFIX,analtime.org
 DOMAIN-SUFFIX,analvids.com
 DOMAIN-SUFFIX,analytics-alv.google.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,analytics.tiktok.com
@@ -2708,6 +2712,7 @@ DOMAIN-SUFFIX,applexpo.net
 DOMAIN-SUFFIX,applezh.com
 DOMAIN-SUFFIX,applf.com
 DOMAIN-SUFFIX,applfe.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applle.com
@@ -16403,7 +16408,6 @@ DOMAIN-SUFFIX,imtoken.fans
 DOMAIN-SUFFIX,imzog.com
 DOMAIN-SUFFIX,in-bank.ru
 DOMAIN-SUFFIX,in-disguise.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,in.com
 DOMAIN-SUFFIX,in99.org
 DOMAIN-SUFFIX,inaporn.com
@@ -16606,6 +16610,7 @@ DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,institutionofelectronics.ac.uk
 DOMAIN-SUFFIX,instructables.com
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intarch.ac.uk
@@ -21819,6 +21824,7 @@ DOMAIN-SUFFIX,namsisi.com
 DOMAIN-SUFFIX,namss.ac.uk
 DOMAIN-SUFFIX,namu.wiki
 DOMAIN-SUFFIX,nan-net.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nanocmos.ac.uk
 DOMAIN-SUFFIX,nanonamad.com
 DOMAIN-SUFFIX,nanopool.org
@@ -26403,6 +26409,7 @@ DOMAIN-SUFFIX,regionalvisions.ac.uk
 DOMAIN-SUFFIX,regiongold.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,reid-kerr.ac.uk
 DOMAIN-SUFFIX,reidkerr.ac.uk
 DOMAIN-SUFFIX,reigate.ac.uk
@@ -29229,6 +29236,7 @@ DOMAIN-SUFFIX,starlink.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,stars.ac.uk
 DOMAIN-SUFFIX,starship-ent.com
 DOMAIN-SUFFIX,starsze.icu
@@ -32206,6 +32214,7 @@ DOMAIN-SUFFIX,utcnist2.colorado.edu
 DOMAIN-SUFFIX,utcnist3.colorado.edu
 DOMAIN-SUFFIX,utcreading.ac.uk
 DOMAIN-SUFFIX,utdstc.com
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,utopianpal.com
 DOMAIN-SUFFIX,uu-gg.com
 DOMAIN-SUFFIX,uug22.com
@@ -33021,6 +33030,7 @@ DOMAIN-SUFFIX,vmwservices.com
 DOMAIN-SUFFIX,vmwxw.com
 DOMAIN-SUFFIX,vn.hao123.com
 DOMAIN-SUFFIX,vnanchoi.ca
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vnet.link
 DOMAIN-SUFFIX,vnware.net
 DOMAIN-SUFFIX,voa.gov
@@ -34017,6 +34027,7 @@ DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,winchester.ac.uk
 DOMAIN-SUFFIX,wincoll.ac.uk
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
