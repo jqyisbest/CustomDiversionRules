@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 36241
+# Total count: 36247
 #
-# Update: 2026-12-31 07:50:52(GMT+8)
+# Update: 2027-01-01 07:47:00(GMT+8)
 #
 #==========================================================================
 payload:
@@ -1157,6 +1157,7 @@ payload:
   - DOMAIN-SUFFIX,ads.yandex.ru
   - DOMAIN-SUFFIX,ads.youtube.com
   - DOMAIN-SUFFIX,adsadvisor.io
+  - DOMAIN-SUFFIX,adsbygoogle.com
   - DOMAIN-SUFFIX,adsense.com
   - DOMAIN-SUFFIX,adsensecustomsearchads.com
   - DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -4919,6 +4920,7 @@ payload:
   - DOMAIN-SUFFIX,blws.ac.uk
   - DOMAIN-SUFFIX,blylq.buzz
   - DOMAIN-SUFFIX,blz-contentstack.com
+  - DOMAIN-SUFFIX,blzstatic.com
   - DOMAIN-SUFFIX,bm-bank.ru
   - DOMAIN-SUFFIX,bm14.ac.uk
   - DOMAIN-SUFFIX,bmac.ac.uk
@@ -23104,6 +23106,7 @@ payload:
   - DOMAIN-SUFFIX,nudelive.com
   - DOMAIN-SUFFIX,nudematurewomenpics.com
   - DOMAIN-SUFFIX,nudemilfporn.com
+  - DOMAIN-SUFFIX,nudeov.com
   - DOMAIN-SUFFIX,nudes7.com
   - DOMAIN-SUFFIX,nudespree.com
   - DOMAIN-SUFFIX,nudeteen.org
@@ -25585,6 +25588,7 @@ payload:
   - DOMAIN-SUFFIX,prostudiobeatscybersale.com
   - DOMAIN-SUFFIX,proteus.ac.uk
   - DOMAIN-SUFFIX,prothots.com
+  - DOMAIN-SUFFIX,protobuf.dev
   - DOMAIN-SUFFIX,proton.me
   - DOMAIN-SUFFIX,protondb.com
   - DOMAIN-SUFFIX,protonmail.ch
@@ -27451,6 +27455,7 @@ payload:
   - DOMAIN-SUFFIX,screw-my-wife.com
   - DOMAIN-SUFFIX,scri.ac.uk
   - DOMAIN-SUFFIX,scribd.com
+  - DOMAIN-SUFFIX,scriptcat.org
   - DOMAIN-SUFFIX,scripts-for-ucoz.ru
   - DOMAIN-SUFFIX,scriptspot.com
   - DOMAIN-SUFFIX,scrolla.ac.uk
@@ -34195,6 +34200,7 @@ payload:
   - DOMAIN-SUFFIX,work2icu.org
   - DOMAIN-SUFFIX,workandhome.ac.uk
   - DOMAIN-SUFFIX,workatruna.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,workerdemo.org.hk
   - DOMAIN-SUFFIX,workerempowerment.org
   - DOMAIN-SUFFIX,workers.dev
