@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/jqyisbest/CustomDiversionRules
 #
-# Total count: 36247
+# Total count: 36248
 #
-# Update: 2027-01-01 07:47:00(GMT+8)
+# Update: 2027-01-02 07:55:03(GMT+8)
 #
 #==========================================================================
 payload:
@@ -31313,6 +31313,7 @@ payload:
   - DOMAIN-SUFFIX,tsuradou.noonvob.com
   - DOMAIN-SUFFIX,tsyum.com
   - DOMAIN-SUFFIX,tt-rss.org
+  - DOMAIN-SUFFIX,tt.ru
   - DOMAIN-SUFFIX,tt1069.com
   - DOMAIN-SUFFIX,ttc.ac.uk
   - DOMAIN-SUFFIX,ttcdn-us.com
